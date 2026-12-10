@@ -1,7 +1,9 @@
 describe('GadgetTrustX — alur publik buyer', () => {
   it('TC-F04-EP-02 — Pengunjung mencari iPhone dan melihat produk yang cocok', () => {
     cy.intercept('GET', '**/api/devices').as('catalog');
-    cy.visit('/marketplace');
+    cy.visit('/');
+    cy.contains('a[href="/marketplace"]', 'Jelajahi Marketplace').click();
+    cy.location('pathname').should('eq', '/marketplace');
     cy.wait('@catalog').its('response.statusCode').should('eq', 200);
 
     cy.contains('button', 'Jelajahi Semua Produk').click();
