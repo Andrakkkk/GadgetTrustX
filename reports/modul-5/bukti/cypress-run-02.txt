@@ -1,0 +1,137 @@
+PS F:\smart-device-marketplace> node .\node_modules\cypress\bin\cypress run --browser edge --runner-ui --spec cypress/e2e/gadgettrustx.cy.js --config baseUrl=http://127.0.0.1:3216
+
+
+================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        16.5.0                                                                         │
+  │ Browser:        Edge 158 (headless)                                                            │
+  │ Node Version:   v24.19.0 (C:\Program Files\nodejs\node.exe)                                    │
+  │ Specs:          1 found (gadgettrustx.cy.js)                                                   │
+  │ Searched:       F:\smart-device-marketplace\cypress\e2e\gadgettrustx.cy.js                     │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  gadgettrustx.cy.js                                                              (1 of 1)
+
+
+  GadgetTrustX — alur publik buyer
+    1) TC-F04-EP-02 — Pengunjung mencari iPhone dan melihat produk yang cocok
+    2) TC-F08-EP-03 — Pengunjung melihat penolakan untuk IMEI dengan checksum salah
+    3) TC-F09-EP-03 — Pengunjung mengetik 81 karakter dan kolom menyimpan 80
+
+
+  0 passing (3s)
+  3 failing
+
+  1) GadgetTrustX — alur publik buyer
+       TC-F04-EP-02 — Pengunjung mencari iPhone dan melihat produk yang cocok:
+     Error: The following error originated from your application code, not from Cypress.
+
+  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+
+When Cypress detects uncaught errors originating from your application it will automatically fail the current test.
+
+This behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.
+
+https://on.cypress.io/uncaught-exception-from-application
+      at rX (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:46254)
+      at iu (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:97295)
+      at sd (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:137985)
+      at <unknown> (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:132871)
+      at se (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:132972)
+      at s$ (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:159536)
+      at MessagePort.O (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:7701)
+
+  2) GadgetTrustX — alur publik buyer
+       TC-F08-EP-03 — Pengunjung melihat penolakan untuk IMEI dengan checksum salah:
+     Error: The following error originated from your application code, not from Cypress.
+
+  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+
+When Cypress detects uncaught errors originating from your application it will automatically fail the current test.
+
+This behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.
+
+https://on.cypress.io/uncaught-exception-from-application
+      at rX (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:46254)
+      at iu (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:97295)
+      at sd (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:137985)
+      at <unknown> (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:132871)
+      at se (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:132972)
+      at s$ (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:159536)
+      at MessagePort.O (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:7701)
+
+  3) GadgetTrustX — alur publik buyer
+       TC-F09-EP-03 — Pengunjung mengetik 81 karakter dan kolom menyimpan 80:
+     Error: The following error originated from your application code, not from Cypress.
+
+  > Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+
+When Cypress detects uncaught errors originating from your application it will automatically fail the current test.
+
+This behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.
+
+https://on.cypress.io/uncaught-exception-from-application
+      at rX (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:46254)
+      at iu (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:97295)
+      at sd (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:137985)
+      at <unknown> (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:132871)
+      at se (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:132972)
+      at s$ (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:159536)
+      at MessagePort.O (http://127.0.0.1:3216/_next/static/chunks/0v9c2uadhpd-i.js:1:7701)
+
+
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        3                                                                                │
+  │ Passing:      0                                                                                │
+  │ Failing:      3                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  3                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     3 seconds                                                                        │
+  │ Spec Ran:     gadgettrustx.cy.js                                                               │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  F:\smart-device-marketplace\outputs\prelab-modul5\cypress\screenshots\gadgettrus     (1254x627)
+     tx.cy.js\GadgetTrustX — alur publik buyer -- TC-F04-EP-02 — Pengunjung mencari i               
+     Phone dan melihat produk yang cocok (failed).png                                               
+  -  F:\smart-device-marketplace\outputs\prelab-modul5\cypress\screenshots\gadgettrus     (1254x627)
+     tx.cy.js\GadgetTrustX — alur publik buyer -- TC-F08-EP-03 — Pengunjung melihat p               
+     enolakan untuk IMEI dengan checksum salah (failed).png                                         
+  -  F:\smart-device-marketplace\outputs\prelab-modul5\cypress\screenshots\gadgettrus     (1254x627)
+     tx.cy.js\GadgetTrustX — alur publik buyer -- TC-F09-EP-03 — Pengunjung mengetik                
+     81 karakter dan kolom menyimpan 80 (failed).png                                                
+
+
+  (Video)
+
+  -  Started compressing: Compressing to 32 CRF                                                     
+  -  Finished compressing: 0 seconds                                                 
+
+  -  Video output: F:\smart-device-marketplace\outputs\prelab-modul5\cypress\videos\gadgettrustx.cy.js.mp4
+
+
+================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ×  gadgettrustx.cy.js                       00:03        3        -        3        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ×  1 of 1 failed (100%)                     00:03        3        -        3        -        -  
+

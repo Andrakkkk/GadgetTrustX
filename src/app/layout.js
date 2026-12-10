@@ -1,3 +1,4 @@
+import Script from 'next/script';
 import './globals.css';
 import { AuthProvider } from '@/hooks/useAuth';
 import { ToastProvider } from '@/components/Toast';
@@ -25,24 +26,17 @@ export default function RootLayout({ children }) {
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet" />
         <link rel="icon" href="/images/gadgettrustx_logo_1777378546198.jpg?v=3" />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              try {
-                var theme = localStorage.getItem('gtx_theme');
-                if (theme === 'light') {
-                  document.documentElement.classList.add('light');
-                } else {
-                  document.documentElement.classList.remove('light');
-                }
-              } catch (e) {}
-            `,
-          }}
-        />
       </head>
       <body className="min-h-screen transition-colors duration-300">
+        <Script id="gtx-theme-init" strategy="beforeInteractive">
+          {`
+            try {
+              var theme = localStorage.getItem('gtx_theme');
+              document.documentElement.classList.toggle('light', theme === 'light');
+            } catch (e) {}
+          `}
+        </Script>
         <ToastProvider>
           <AuthProvider>
             <CustomAlertContainer />

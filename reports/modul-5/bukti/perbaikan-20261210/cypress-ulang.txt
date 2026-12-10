@@ -1,0 +1,73 @@
+
+
+================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        16.5.0                                                                         │
+  │ Browser:        Edge 158 (headless)                                                            │
+  │ Node Version:   v24.19.0 (C:\Program Files\nodejs\node.exe)                                    │
+  │ Specs:          1 found (gadgettrustx.cy.js)                                                   │
+  │ Searched:       F:\smart-device-marketplace\cypress\e2e\gadgettrustx.cy.js                     │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  gadgettrustx.cy.js                                                              (1 of 1)
+
+
+  GadgetTrustX — alur publik buyer
+    √ TC-F04-EP-02 — Pengunjung mencari iPhone dan melihat produk yang cocok (2973ms)
+    √ TC-F08-EP-03 — Pengunjung melihat penolakan untuk IMEI dengan checksum salah (2210ms)
+    √ TC-F09-EP-03 — Pengunjung mengetik 81 karakter dan kolom menyimpan 80 (612ms)
+
+
+  3 passing (6s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        3                                                                                │
+  │ Passing:      3                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  3                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     5 seconds                                                                        │
+  │ Spec Ran:     gadgettrustx.cy.js                                                               │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  F:\smart-device-marketplace\outputs\prelab-modul5\bukti\perbaikan-20261210\ulang     (1254x627)
+     -screenshots\gadgettrustx.cy.js\TC-F04-EP-02.png                                               
+  -  F:\smart-device-marketplace\outputs\prelab-modul5\bukti\perbaikan-20261210\ulang     (1254x627)
+     -screenshots\gadgettrustx.cy.js\TC-F08-EP-03.png                                               
+  -  F:\smart-device-marketplace\outputs\prelab-modul5\bukti\perbaikan-20261210\ulang     (1254x627)
+     -screenshots\gadgettrustx.cy.js\TC-F09-EP-03.png                                               
+
+
+  (Video)
+
+  -  Started compressing: Compressing to 32 CRF                                                     
+  -  Finished compressing: 0 seconds                                                 
+
+  -  Video output: F:\smart-device-marketplace\outputs\prelab-modul5\bukti\perbaikan-20261210\ulang-videos\gadgettrustx.cy.js.mp4
+
+
+================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ √  gadgettrustx.cy.js                       00:05        3        3        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    √  All specs passed!                        00:05        3        3        -        -        -  
+
