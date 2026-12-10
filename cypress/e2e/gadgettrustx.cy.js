@@ -37,4 +37,38 @@ describe('GadgetTrustX — alur publik buyer', () => {
     cy.contains('span', /^80\/80$/).should('be.visible');
     cy.screenshot('TC-F09-EP-03', { capture: 'runner' });
   });
+
+  it('TC-F01-EP-04 — Pengunjung mengisi email berformat salah pada Login', () => {
+    cy.visit('/login');
+    cy.get('form input[type="email"]').type('buyer.existing.prelab.test');
+
+    cy.get('form input[type="email"]').should(($email) => {
+      expect($email[0].validity.typeMismatch, 'format email ditolak browser').to.equal(true);
+    });
+    cy.screenshot('TC-F01-EP-04', { capture: 'runner' });
+  });
+
+  it('TC-F03-EP-04 — Pengunjung membuka Lupa Password dengan email wajib kosong', () => {
+    cy.visit('/login');
+    cy.contains('button', 'Lupa password?').click();
+
+    cy.get('form input[type="email"][required]').should(($email) => {
+      expect($email[0].validity.valueMissing, 'email wajib belum diisi').to.equal(true);
+    });
+    cy.screenshot('TC-F03-EP-04', { capture: 'runner' });
+  });
+
+  it('TC-F10-EP-02 — Pengunjung mencoba menurunkan budget melewati Rp2.000.000', () => {
+    cy.visit('/smart-matching');
+    cy.contains('button', 'Daily Lifestyle').click();
+    cy.contains('h2', 'Batas Budget Maksimal').should('be.visible');
+
+    const budgetSlider = 'input[type="range"]';
+    cy.get(budgetSlider).focus();
+    cy.press(Cypress.Keyboard.Keys.HOME);
+    cy.get(budgetSlider).should('have.value', '2000000');
+    cy.press(Cypress.Keyboard.Keys.LEFT);
+    cy.get(budgetSlider).should('have.value', '2000000');
+    cy.screenshot('TC-F10-EP-02', { capture: 'runner' });
+  });
 });
