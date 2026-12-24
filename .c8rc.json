@@ -1,0 +1,20 @@
+{
+  "include": [
+    "src/app/api/auth/login/route.js",
+    "src/app/api/auth/register/route.js",
+    "src/app/api/auth/reset-password/route.js",
+    "src/app/api/imei-check/route.js",
+    "src/app/api/price-checker/route.js",
+    "src/utils/catalog.js",
+    "src/utils/validation.js",
+    "src/lib/gemini-ai.js",
+    "src/lib/authPassword.js"
+  ],
+  "all": true,
+  "reporter": [
+    "text",
+    "json-summary",
+    "html"
+  ],
+  "reports-dir": "coverage/modul4"
+}
