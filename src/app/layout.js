@@ -1,10 +1,15 @@
 import './globals.css';
+import { Inter } from 'next/font/google';
+import logo from '../../public/logo.png';
 import { AuthProvider } from '@/hooks/useAuth';
 import { ToastProvider } from '@/components/Toast';
 import Navbar from '@/components/Navbar';
 import ChatWidget from '@/components/ChatWidget';
 import CustomAlertContainer from '@/components/CustomAlert';
 import RouteMotion from '@/components/RouteMotion';
+
+const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-inter' });
+
 export const metadata = {
   title: 'GadgetTrustX — Marketplace Gadget Terpercaya Indonesia',
   description: 'Beli & jual smartphone, laptop, dan gadget bekas berkualitas dari seller terverifikasi. Dilengkapi AI valuation, cek IMEI, dan proteksi pembeli.',
@@ -15,7 +20,7 @@ export const metadata = {
     type: 'website',
   },
   icons: {
-    icon: '/images/gadgettrustx_logo_1777378546198.jpg',
+    icon: { url: logo.src, type: 'image/png' },
   },
 };
 
@@ -23,10 +28,6 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet" />
-        <link rel="icon" href="/images/gadgettrustx_logo_1777378546198.jpg?v=3" />
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -42,7 +43,7 @@ export default function RootLayout({ children }) {
           }}
         />
       </head>
-      <body className="min-h-screen transition-colors duration-300">
+      <body className={`${inter.variable} min-h-screen transition-colors duration-300`}>
         <ToastProvider>
           <AuthProvider>
             <CustomAlertContainer />

@@ -1,6 +1,8 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
+import logo from '../../public/logo.png';
 import { useAuth } from '@/hooks/useAuth';
 import { usePathname } from 'next/navigation';
 import { useState, useEffect, useRef } from 'react';
@@ -136,7 +138,7 @@ export default function Navbar() {
 
               <Link href="/" className="flex items-center gap-1.5 group">
                 <div className="w-8 h-8 rounded-xl flex items-center justify-center group-hover:scale-110 transition-all">
-                  <img src="/logo.png" alt="GadgetTrustX Logo" className="w-full h-full object-contain drop-shadow-[0_0_8px_rgba(59,130,246,0.5)]" />
+                  <Image src={logo} unoptimized alt="GadgetTrustX Logo" className="w-full h-full object-contain drop-shadow-[0_0_8px_rgba(59,130,246,0.5)]" />
                 </div>
                 <span className="text-lg font-black tracking-tight hidden sm:block">
                   <span className="text-white group-hover:text-blue-300 transition-colors">Gadget</span>

@@ -1,6 +1,8 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
+import logo from '../../public/logo.png';
 import { useState } from 'react';
 
 const footerGroups = [
@@ -66,7 +68,7 @@ export default function Footer() {
           <div className="max-w-sm space-y-6">
             <Link href="/" className="inline-flex items-center gap-2 group">
               <div className="w-9 h-9 rounded-xl flex items-center justify-center group-hover:scale-105 transition-all">
-                <img src="/logo.png" alt="GadgetTrustX Logo" className="w-full h-full object-contain drop-shadow-[0_0_8px_rgba(59,130,246,0.5)]" />
+                <Image src={logo} unoptimized alt="GadgetTrustX Logo" className="w-full h-full object-contain drop-shadow-[0_0_8px_rgba(59,130,246,0.5)]" />
               </div>
               <span className="text-xl font-black tracking-tight">
                 <span className="text-white">Gadget</span>

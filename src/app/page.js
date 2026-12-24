@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import heroDevices from '../../public/images/home-hero-devices.jpg';
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
@@ -170,10 +171,10 @@ export default function Home() {
         {/* Background image */}
         <div className="hero-img absolute inset-0 -z-20 scale-105">
           <Image
-            src="/images/home-hero-devices.jpg"
+            src={heroDevices}
             alt="Premium gadgets collection"
             fill
-            priority
+            preload
             sizes="100vw"
             className="object-cover object-center"
           />
